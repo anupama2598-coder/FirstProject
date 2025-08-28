@@ -97,15 +97,15 @@ class MainActivity : AppCompatActivity() {
             ).show()
         }
         bluetoothManager = getSystemService(BLUETOOTH_SERVICE) as BluetoothManager
-        mBluetoothAdapter = bluetoothManager!!.adapter
+        mBluetoothAdapter = bluetoothManager.adapter
 
         btn_scan.setOnClickListener(View.OnClickListener {
-            if (mBluetoothAdapter == null || !mBluetoothAdapter!!.isEnabled) {
+            if (mBluetoothAdapter == null || !mBluetoothAdapter.isEnabled) {
                 val enableBtIntent = Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE)
                 startActivityForResult(enableBtIntent, REQUEST_ENABLE_BT)
             } else {
                 if (Build.VERSION.SDK_INT >= 21) {
-                    mLEScanner = mBluetoothAdapter!!.bluetoothLeScanner
+                    mLEScanner = mBluetoothAdapter.bluetoothLeScanner
                     settings = ScanSettings.Builder()
                         .setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY)
                         .build()
