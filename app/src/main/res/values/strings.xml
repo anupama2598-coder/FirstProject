@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BottomSheetApp</string>
+    <string name="view_list">View List</string>
+    <string name="bottomsheet_diaglog">Bottomsheet Diaglog</string>
+    <string name="connected">connected</string>
+    <string name="on">ON</string>
+</resources>
